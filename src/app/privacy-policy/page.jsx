@@ -9,7 +9,7 @@ export const metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <main className="min-h-screen bg-[#070b14] text-slate-200 px-6 py-20 md:py-24">
-      <div className="mx-auto max-w-3xl">
+      <div className="mx-auto max-w-8xl">
         <div className="mb-10 border-b border-slate-800 pb-6">
           <p className="text-sm font-medium uppercase tracking-widest text-cyan-400">
             Legal
